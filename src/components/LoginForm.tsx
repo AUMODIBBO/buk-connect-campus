@@ -1,7 +1,7 @@
 
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
-import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
+import { CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -54,53 +54,47 @@ const LoginForm = () => {
   };
 
   return (
-    <Card className="w-full max-w-md">
-      <CardHeader className="space-y-1">
-        <div className="flex justify-center mb-2">
-          <img 
-            src="/lovable-uploads/eb017054-3fd0-4935-a712-f04fe7c21fc0.png" 
-            alt="BUK Logo" 
-            className="h-14 w-auto"
-          />
-        </div>
-        <CardTitle className="text-2xl text-center text-buk-blue">BUK Companion App</CardTitle>
-        <CardDescription className="text-center">
-          Sign in to access your account
+    <div>
+      <CardHeader className="p-0 mb-6">
+        <CardTitle className="text-2xl font-bold text-buk-blue">Sign In</CardTitle>
+        <CardDescription className="mt-2">
+          Access your BUK Companion account
         </CardDescription>
       </CardHeader>
+      
       <form onSubmit={handleSubmit}>
-        <CardContent className="space-y-4">
-          {showCredentials && (
-            <Alert className="bg-blue-50 border-buk-blue">
-              <AlertCircle className="h-4 w-4 text-buk-blue" />
-              <AlertDescription className="text-sm">
-                <strong>Demo Access:</strong> Use password <code className="bg-gray-100 px-1 rounded">12345</code> with any of these IDs:
-                <ul className="mt-1 list-disc list-inside">
-                  <li>Student: <code className="bg-gray-100 px-1 rounded">BUK/CIT/19/1001</code></li>
-                  <li>Teacher: <code className="bg-gray-100 px-1 rounded">BUK/STAFF/2015/101</code></li>
-                  <li>Admin: <code className="bg-gray-100 px-1 rounded">BUK/CIT/2010/001</code></li>
-                </ul>
-              </AlertDescription>
-            </Alert>
-          )}
-          
+        {showCredentials && (
+          <Alert className="mb-6 bg-blue-50 border-buk-blue">
+            <AlertCircle className="h-4 w-4 text-buk-blue" />
+            <AlertDescription className="text-sm">
+              <strong>Demo Access:</strong> Use password <code className="bg-gray-100 px-1 rounded">12345</code> with any of these IDs:
+              <ul className="mt-1 list-disc list-inside">
+                <li>Student: <code className="bg-gray-100 px-1 rounded">BUK/CIT/19/1001</code></li>
+                <li>Teacher: <code className="bg-gray-100 px-1 rounded">BUK/STAFF/2015/101</code></li>
+                <li>Admin: <code className="bg-gray-100 px-1 rounded">BUK/CIT/2010/001</code></li>
+              </ul>
+            </AlertDescription>
+          </Alert>
+        )}
+        
+        <div className="space-y-4">
           <div className="space-y-2">
             <RadioGroup
               defaultValue="student"
               value={role}
               onValueChange={(value) => setRole(value as UserRole)}
-              className="flex flex-wrap justify-center gap-4"
+              className="flex flex-wrap gap-4"
             >
               <div className="flex items-center space-x-2">
-                <RadioGroupItem value="student" id="student" />
+                <RadioGroupItem value="student" id="student" className="text-buk-blue" />
                 <Label htmlFor="student">Student</Label>
               </div>
               <div className="flex items-center space-x-2">
-                <RadioGroupItem value="teacher" id="teacher" />
+                <RadioGroupItem value="teacher" id="teacher" className="text-buk-blue" />
                 <Label htmlFor="teacher">Teacher</Label>
               </div>
               <div className="flex items-center space-x-2">
-                <RadioGroupItem value="admin" id="admin" />
+                <RadioGroupItem value="admin" id="admin" className="text-buk-blue" />
                 <Label htmlFor="admin">Admin</Label>
               </div>
             </RadioGroup>
@@ -113,6 +107,7 @@ const LoginForm = () => {
               placeholder={getPlaceholder()} 
               value={id}
               onChange={(e) => setId(e.target.value)}
+              className="border-gray-300 focus:border-buk-blue focus:ring-buk-blue"
               required 
             />
           </div>
@@ -130,6 +125,7 @@ const LoginForm = () => {
               placeholder="Enter your password"
               value={password}
               onChange={(e) => setPassword(e.target.value)}
+              className="border-gray-300 focus:border-buk-blue focus:ring-buk-blue"
               required 
             />
           </div>
@@ -156,8 +152,7 @@ const LoginForm = () => {
               Fill demo credentials
             </Button>
           )}
-        </CardContent>
-        <CardFooter>
+          
           <Button 
             className="w-full gap-2 bg-buk-blue hover:bg-buk-blue/90" 
             type="submit" 
@@ -175,9 +170,9 @@ const LoginForm = () => {
               </>
             )}
           </Button>
-        </CardFooter>
+        </div>
       </form>
-    </Card>
+    </div>
   );
 };
 

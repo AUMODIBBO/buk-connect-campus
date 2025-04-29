@@ -97,6 +97,12 @@
   }
 }
 
+/* Harvard-inspired pattern styles */
+.pattern-grid-lg {
+  background-image: radial-gradient(#FFF 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
 .buk-loader {
   width: 48px;
   height: 48px;
@@ -142,4 +148,29 @@
   .container {
     max-width: 1024px;
   }
+}
+
+@media (min-width: 1280px) {
+  .container {
+    max-width: 1280px;
+  }
+}
+
+/* Harvard-inspired typography enhancements */
+h1, h2, h3, h4, h5, h6 {
+  @apply font-sans font-bold;
+}
+
+/* Harvard-inspired link transitions */
+a {
+  @apply transition duration-200;
+}
+
+/* Button enhancements */
+.btn-primary {
+  @apply bg-buk-blue text-white hover:bg-buk-blue/90 transition duration-200;
+}
+
+.btn-outline {
+  @apply border border-buk-blue text-buk-blue hover:bg-buk-blue/10 transition duration-200;
 }
