@@ -1,4 +1,3 @@
-
 import type { Config } from "tailwindcss";
 
 export default {
@@ -26,9 +25,8 @@ export default {
 				background: 'hsl(var(--background))',
 				foreground: 'hsl(var(--foreground))',
 				buk: {
-					green: '#1B5E20',
-					purple: '#6750A4',
-					gold: '#FFD700',
+					blue: '#0092FF', // Updated to match the logo blue color
+					white: '#FFFFFF',
 				},
 				primary: {
 					DEFAULT: 'hsl(var(--primary))',

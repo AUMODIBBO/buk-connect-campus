@@ -39,7 +39,14 @@ const LoginForm = () => {
   return (
     <Card className="w-full max-w-md">
       <CardHeader className="space-y-1">
-        <CardTitle className="text-2xl text-center">BUK Connect</CardTitle>
+        <div className="flex justify-center mb-2">
+          <img 
+            src="/lovable-uploads/eb017054-3fd0-4935-a712-f04fe7c21fc0.png" 
+            alt="BUK Logo" 
+            className="h-14 w-auto"
+          />
+        </div>
+        <CardTitle className="text-2xl text-center text-buk-blue">BUK Companion App</CardTitle>
         <CardDescription className="text-center">
           Sign in to access your account
         </CardDescription>
@@ -82,7 +89,7 @@ const LoginForm = () => {
           <div className="space-y-2">
             <div className="flex items-center justify-between">
               <Label htmlFor="password">Password</Label>
-              <a href="#" className="text-sm text-primary hover:underline">
+              <a href="#" className="text-sm text-buk-blue hover:underline">
                 Forgot password?
               </a>
             </div>
@@ -98,7 +105,7 @@ const LoginForm = () => {
         </CardContent>
         <CardFooter>
           <Button 
-            className="w-full gap-2" 
+            className="w-full gap-2 bg-buk-blue hover:bg-buk-blue/90" 
             type="submit" 
             disabled={isLoading}
           >

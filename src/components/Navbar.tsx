@@ -1,4 +1,3 @@
-
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import { Button } from "@/components/ui/button";
@@ -64,8 +63,12 @@ const Navbar = () => {
               <SheetHeader>
                 <SheetTitle className="text-left">
                   <div className="flex items-center space-x-2">
-                    <span className="font-bold text-buk-purple">BUK</span>
-                    <span className="font-medium">Connect</span>
+                    <img 
+                      src="/lovable-uploads/eb017054-3fd0-4935-a712-f04fe7c21fc0.png" 
+                      alt="BUK Logo" 
+                      className="h-8 w-auto"
+                    />
+                    <span className="font-medium">BUK Companion App</span>
                   </div>
                 </SheetTitle>
               </SheetHeader>
@@ -130,9 +133,13 @@ const Navbar = () => {
               </div>
             </SheetContent>
           </Sheet>
-          <div className="flex items-center gap-1">
-            <span className="font-bold text-buk-purple text-xl">BUK</span>
-            <span className="font-medium text-xl hidden sm:inline">Connect</span>
+          <div className="flex items-center gap-2">
+            <img 
+              src="/lovable-uploads/eb017054-3fd0-4935-a712-f04fe7c21fc0.png" 
+              alt="BUK Logo" 
+              className="h-8 w-auto hidden sm:block"
+            />
+            <span className="font-medium text-buk-blue text-xl">BUK Companion App</span>
           </div>
         </div>
         <nav className="hidden md:flex items-center gap-6">

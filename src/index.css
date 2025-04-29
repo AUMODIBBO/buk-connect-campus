@@ -16,16 +16,16 @@
     --popover: 0 0% 100%;
     --popover-foreground: 222.2 84% 4.9%;
 
-    --primary: 262.1 83.3% 57.8%;
+    --primary: 202 100% 50%;  /* Updated to BUK blue */
     --primary-foreground: 210 40% 98%;
 
-    --secondary: 120 73% 25%;
-    --secondary-foreground: 210 40% 98%;
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
 
     --muted: 210 40% 96.1%;
     --muted-foreground: 215.4 16.3% 46.9%;
 
-    --accent: 51 100% 50%;
+    --accent: 202 100% 50%;  /* Updated to BUK blue */
     --accent-foreground: 222.2 47.4% 11.2%;
 
     --destructive: 0 84.2% 60.2%;
@@ -33,18 +33,18 @@
 
     --border: 214.3 31.8% 91.4%;
     --input: 214.3 31.8% 91.4%;
-    --ring: 262.1 83.3% 57.8%;
+    --ring: 202 100% 50%;  /* Updated to BUK blue */
 
     --radius: 0.5rem;
     
     --sidebar-background: 0 0% 98%;
     --sidebar-foreground: 240 5.3% 26.1%;
-    --sidebar-primary: 262.1 83.3% 57.8%;
+    --sidebar-primary: 202 100% 50%;  /* Updated to BUK blue */
     --sidebar-primary-foreground: 0 0% 98%;
     --sidebar-accent: 240 4.8% 95.9%;
     --sidebar-accent-foreground: 240 5.9% 10%;
     --sidebar-border: 220 13% 91%;
-    --sidebar-ring: 262.1 83.3% 57.8%;
+    --sidebar-ring: 202 100% 50%;  /* Updated to BUK blue */
   }
 
   .dark {
@@ -57,16 +57,16 @@
     --popover: 222.2 84% 4.9%;
     --popover-foreground: 210 40% 98%;
 
-    --primary: 262.1 83.3% 57.8%;
+    --primary: 202 100% 50%;  /* Updated to BUK blue */
     --primary-foreground: 222.2 47.4% 11.2%;
 
-    --secondary: 120 73% 25%;
+    --secondary: 217.2 32.6% 17.5%;
     --secondary-foreground: 210 40% 98%;
 
     --muted: 217.2 32.6% 17.5%;
     --muted-foreground: 215 20.2% 65.1%;
 
-    --accent: 51 100% 50%;
+    --accent: 202 100% 50%;  /* Updated to BUK blue */
     --accent-foreground: 210 40% 98%;
 
     --destructive: 0 62.8% 30.6%;
@@ -74,16 +74,16 @@
 
     --border: 217.2 32.6% 17.5%;
     --input: 217.2 32.6% 17.5%;
-    --ring: 262.1 83.3% 57.8%;
+    --ring: 202 100% 50%;  /* Updated to BUK blue */
     
     --sidebar-background: 240 5.9% 10%;
     --sidebar-foreground: 240 4.8% 95.9%;
-    --sidebar-primary: 262.1 83.3% 57.8%;
+    --sidebar-primary: 202 100% 50%;  /* Updated to BUK blue */
     --sidebar-primary-foreground: 0 0% 100%;
     --sidebar-accent: 240 3.7% 15.9%;
     --sidebar-accent-foreground: 240 4.8% 95.9%;
     --sidebar-border: 240 3.7% 15.9%;
-    --sidebar-ring: 262.1 83.3% 57.8%;
+    --sidebar-ring: 202 100% 50%;  /* Updated to BUK blue */
   }
 }
 
@@ -100,8 +100,8 @@
 .buk-loader {
   width: 48px;
   height: 48px;
-  border: 5px solid #6750A4;
-  border-bottom-color: #1B5E20;
+  border: 5px solid #0092FF;  /* Updated to BUK blue */
+  border-bottom-color: #FFFFFF;  /* Updated to BUK white */
   border-radius: 50%;
   display: inline-block;
   box-sizing: border-box;
