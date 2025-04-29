@@ -1,0 +1,85 @@
+
+export type UserRole = 'student' | 'teacher' | 'admin';
+
+export interface User {
+  id: string;
+  name: string;
+  email: string;
+  role: UserRole;
+  avatar?: string;
+}
+
+export interface Student extends User {
+  studentId: string;
+  department: string;
+  level: string;
+  registeredCourses: Course[];
+  results: CourseResult[];
+  payments: Payment[];
+}
+
+export interface Teacher extends User {
+  staffId: string;
+  department: string;
+  assignedCourses: Course[];
+}
+
+export interface Admin extends User {
+  staffId: string;
+  department: string;
+  accessLevel: string;
+}
+
+export interface Course {
+  id: string;
+  code: string;
+  title: string;
+  units: number;
+  department: string;
+  level: string;
+  semester: string;
+  teacher?: string;
+}
+
+export interface CourseResult {
+  courseId: string;
+  courseCode: string;
+  courseTitle: string;
+  score: number;
+  grade: string;
+  units: number;
+  semester: string;
+  academicYear: string;
+}
+
+export interface Payment {
+  id: string;
+  type: string;
+  amount: number;
+  status: 'pending' | 'completed' | 'failed';
+  date: string;
+  reference: string;
+}
+
+export interface Notification {
+  id: string;
+  title: string;
+  message: string;
+  date: string;
+  read: boolean;
+  type: 'general' | 'academic' | 'payment';
+}
+
+export interface TimeTableEntry {
+  day: string;
+  time: string;
+  course: string;
+  venue: string;
+}
+
+export interface AuthContextType {
+  user: User | null;
+  login: (id: string, password: string, role: UserRole) => Promise<boolean>;
+  logout: () => void;
+  isLoading: boolean;
+}
