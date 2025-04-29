@@ -8,7 +8,8 @@ import { Label } from "@/components/ui/label";
 import { RadioGroup, RadioGroupItem } from "@/components/ui/radio-group";
 import { UserRole } from "@/types";
 import { useAuth } from "@/contexts/AuthContext";
-import { LogIn } from "lucide-react";
+import { AlertCircle, LogIn } from "lucide-react";
+import { Alert, AlertDescription } from "@/components/ui/alert";
 
 const LoginForm = () => {
   const [id, setId] = useState("");
@@ -16,6 +17,7 @@ const LoginForm = () => {
   const [role, setRole] = useState<UserRole>("student");
   const { login, isLoading } = useAuth();
   const navigate = useNavigate();
+  const [showCredentials, setShowCredentials] = useState(false);
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -36,6 +38,21 @@ const LoginForm = () => {
     }
   };
 
+  const fillDemoCredentials = () => {
+    switch (role) {
+      case "student":
+        setId("BUK/CIT/19/1001");
+        break;
+      case "teacher":
+        setId("BUK/STAFF/2015/101");
+        break;
+      case "admin":
+        setId("BUK/CIT/2010/001");
+        break;
+    }
+    setPassword("12345");
+  };
+
   return (
     <Card className="w-full max-w-md">
       <CardHeader className="space-y-1">
@@ -53,6 +70,20 @@ const LoginForm = () => {
       </CardHeader>
       <form onSubmit={handleSubmit}>
         <CardContent className="space-y-4">
+          {showCredentials && (
+            <Alert className="bg-blue-50 border-buk-blue">
+              <AlertCircle className="h-4 w-4 text-buk-blue" />
+              <AlertDescription className="text-sm">
+                <strong>Demo Access:</strong> Use password <code className="bg-gray-100 px-1 rounded">12345</code> with any of these IDs:
+                <ul className="mt-1 list-disc list-inside">
+                  <li>Student: <code className="bg-gray-100 px-1 rounded">BUK/CIT/19/1001</code></li>
+                  <li>Teacher: <code className="bg-gray-100 px-1 rounded">BUK/STAFF/2015/101</code></li>
+                  <li>Admin: <code className="bg-gray-100 px-1 rounded">BUK/CIT/2010/001</code></li>
+                </ul>
+              </AlertDescription>
+            </Alert>
+          )}
+          
           <div className="space-y-2">
             <RadioGroup
               defaultValue="student"
@@ -102,6 +133,29 @@ const LoginForm = () => {
               required 
             />
           </div>
+          
+          <div className="flex justify-center">
+            <Button 
+              type="button" 
+              variant="link" 
+              size="sm"
+              onClick={() => setShowCredentials(!showCredentials)}
+              className="text-buk-blue"
+            >
+              {showCredentials ? "Hide demo credentials" : "Show demo credentials"}
+            </Button>
+          </div>
+          
+          {showCredentials && (
+            <Button
+              type="button"
+              variant="outline"
+              className="w-full border-buk-blue text-buk-blue hover:bg-buk-blue/10"
+              onClick={fillDemoCredentials}
+            >
+              Fill demo credentials
+            </Button>
+          )}
         </CardContent>
         <CardFooter>
           <Button 

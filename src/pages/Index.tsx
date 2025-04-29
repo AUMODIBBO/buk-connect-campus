@@ -34,16 +34,14 @@ const Index = () => {
         <div className="w-full max-w-4xl grid gap-8 md:grid-cols-2">
           <Card className="overflow-hidden border-0 shadow-lg">
             <CardContent className="p-0">
-              <div className="relative aspect-[4/3] md:aspect-auto md:h-full">
+              <div className="relative aspect-[4/3] md:aspect-auto md:h-full bg-white flex flex-col items-center justify-center p-8">
                 <img 
-                  src="https://i.imgur.com/SdPqNmy.jpg" 
-                  alt="Bayero University Kano Campus" 
-                  className="w-full h-full object-cover"
+                  src="/lovable-uploads/eb017054-3fd0-4935-a712-f04fe7c21fc0.png" 
+                  alt="BUK Logo" 
+                  className="w-48 h-auto mb-6"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex flex-col justify-end text-white p-6">
-                  <h1 className="text-2xl font-bold mb-2">Bayero University Kano</h1>
-                  <p className="text-white/90">Access your campus resources anytime, anywhere.</p>
-                </div>
+                <h1 className="text-2xl font-bold mb-2 text-buk-blue">Bayero University Kano</h1>
+                <p className="text-gray-600 text-center">Access your campus resources anytime, anywhere with the BUK Companion App.</p>
               </div>
             </CardContent>
           </Card>
