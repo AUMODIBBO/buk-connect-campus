@@ -3,25 +3,27 @@ import { Admin } from "@/types";
 
 export const mockAdmins: Admin[] = [
   {
-    id: 'BUK/CIT/2010/001',
-    name: 'Mohammed Ibrahim',
-    email: 'mohammed.i@buk.edu.ng',
-    avatar: '',
-    role: 'admin',
-    department: 'IT Administration',
-    position: 'System Administrator',
-    accessLevel: 'Full Access',
-    responsibleFor: ['User Management', 'System Configuration', 'Security']
+    id: "a1",
+    name: "John Adewale",
+    email: "john.adewale@example.com",
+    employeeId: "BUK/ADMIN/001",
+    department: "Information Technology",
+    title: "System Administrator",
+    avatar: "",
+    joinDate: "2019-05-15",
+    role: "admin",
+    permissions: ["user_management", "system_config", "reports_access"]
   },
   {
-    id: 'BUK/CIT/2010/002',
-    name: 'Amina Yusuf',
-    email: 'amina.y@buk.edu.ng',
-    avatar: '',
-    role: 'admin',
-    department: 'Student Affairs',
-    position: 'Student Records Manager',
-    accessLevel: 'Limited Access',
-    responsibleFor: ['Student Records', 'Course Registration', 'Examination']
+    id: "a2",
+    name: "Sarah Ibrahim",
+    email: "sarah.ibrahim@example.com",
+    employeeId: "BUK/ADMIN/023",
+    department: "Academic Affairs",
+    title: "Academic Administrator",
+    avatar: "",
+    joinDate: "2017-08-12",
+    role: "admin",
+    permissions: ["course_management", "student_records", "faculty_management"]
   }
 ];

@@ -3,36 +3,48 @@ import { Teacher } from "@/types";
 
 export const mockTeachers: Teacher[] = [
   {
-    id: 'BUK/STAFF/2015/101',
-    name: 'Dr. Ahmad Sani',
-    email: 'ahmad.sani@buk.edu.ng',
-    avatar: '',
-    role: 'teacher',
-    department: 'Computer Science',
-    position: 'Associate Professor',
-    office: 'ICT Building, Room 201',
-    officeHours: 'Mon, Wed 1:00 PM - 3:00 PM'
+    id: "t1",
+    name: "Dr. Ahmad Bello",
+    email: "ahmad.bello@example.com",
+    employeeId: "BUK/STAFF/CS/001",
+    department: "Computer Science",
+    title: "Associate Professor",
+    avatar: "",
+    joinDate: "2015-03-10",
+    courses: ["CIT101", "CIT203", "CIT405"],
+    contactInfo: {
+      phone: "+234 802 123 4567",
+      office: "Computer Science Building, Room 105"
+    }
   },
   {
-    id: 'BUK/STAFF/2015/102',
-    name: 'Prof. Fatima Bello',
-    email: 'fatima.bello@buk.edu.ng',
-    avatar: '',
-    role: 'teacher',
-    department: 'Mathematics',
-    position: 'Professor',
-    office: 'Mathematics Complex, Room 305',
-    officeHours: 'Tue, Thu 10:00 AM - 12:00 PM'
+    id: "t2",
+    name: "Prof. Fatima Ibrahim",
+    email: "fatima.ibrahim@example.com",
+    employeeId: "BUK/STAFF/MTH/023",
+    department: "Mathematics",
+    title: "Professor",
+    avatar: "",
+    joinDate: "2010-09-15",
+    courses: ["MTH201", "MTH305", "MTH401"],
+    contactInfo: {
+      phone: "+234 803 987 6543",
+      office: "Science Complex, Room 210"
+    }
   },
   {
-    id: 'BUK/STAFF/2015/103',
-    name: 'Dr. John Okafor',
-    email: 'john.okafor@buk.edu.ng',
-    avatar: '',
-    role: 'teacher',
-    department: 'Biology',
-    position: 'Assistant Professor',
-    office: 'Science Complex, Room 105',
-    officeHours: 'Fri 1:00 PM - 3:00 PM'
+    id: "t3",
+    name: "Dr. Musa Abubakar",
+    email: "musa.abubakar@example.com",
+    employeeId: "BUK/STAFF/BIO/045",
+    department: "Biology",
+    title: "Senior Lecturer",
+    avatar: "",
+    joinDate: "2018-01-20",
+    courses: ["BIO150", "BIO202", "BIO305"],
+    contactInfo: {
+      phone: "+234 805 456 7890",
+      office: "Life Sciences Building, Room 115"
+    }
   }
 ];

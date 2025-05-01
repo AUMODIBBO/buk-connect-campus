@@ -1,4 +1,3 @@
-
 export type UserRole = 'student' | 'teacher' | 'admin';
 
 export interface User {
@@ -82,4 +81,13 @@ export interface AuthContextType {
   login: (id: string, password: string, role: UserRole) => Promise<boolean>;
   logout: () => void;
   isLoading: boolean;
+}
+
+export interface Exam {
+  id: string;
+  course: string;
+  courseCode: string;
+  date: string;
+  time: string;
+  location: string;
 }
