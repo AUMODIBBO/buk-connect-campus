@@ -8,7 +8,7 @@ export const mockNotifications: Notification[] = [
     message: "Course registration for the next semester is now open. Please register before the deadline.",
     date: "2 hours ago",
     read: false,
-    type: "info"
+    type: "academic"
   },
   {
     id: "n2",
@@ -16,7 +16,7 @@ export const mockNotifications: Notification[] = [
     message: "The examination schedule for this semester has been released. Check your dashboard for details.",
     date: "1 day ago",
     read: false,
-    type: "important"
+    type: "academic"
   },
   {
     id: "n3",
@@ -24,7 +24,7 @@ export const mockNotifications: Notification[] = [
     message: "All borrowed books must be returned by the end of this month to avoid late fees.",
     date: "3 days ago",
     read: true,
-    type: "info"
+    type: "general"
   },
   {
     id: "n4",
@@ -32,6 +32,6 @@ export const mockNotifications: Notification[] = [
     message: "The portal will be undergoing maintenance this weekend. Please complete any pending tasks.",
     date: "1 week ago",
     read: true,
-    type: "system"
+    type: "general"
   }
 ];

@@ -1,3 +1,4 @@
+
 export type UserRole = 'student' | 'teacher' | 'admin';
 
 export interface User {
@@ -15,18 +16,36 @@ export interface Student extends User {
   registeredCourses: Course[];
   results: CourseResult[];
   payments: Payment[];
+  // Adding any missing fields that are used in mock data
+  courses?: string[];
+  addressInfo?: {
+    address: string;
+    city: string;
+    state: string;
+    zipCode: string;
+    country: string;
+  };
+  joinDate?: string;
 }
 
 export interface Teacher extends User {
   staffId: string;
   department: string;
   assignedCourses: Course[];
+  // Adding missing fields used in mock data
+  title?: string;
+  joinDate?: string;
+  expertise?: string[];
 }
 
 export interface Admin extends User {
   staffId: string;
   department: string;
   accessLevel: string;
+  // Adding missing fields used in mock data
+  title?: string;
+  joinDate?: string;
+  permissions?: string[];
 }
 
 export interface Course {
@@ -38,6 +57,12 @@ export interface Course {
   level: string;
   semester: string;
   teacher?: string;
+  // Adding missing fields used in mock data
+  description?: string;
+  schedule?: string;
+  location?: string;
+  credits?: number;
+  instructor?: string;
 }
 
 export interface CourseResult {
@@ -66,7 +91,7 @@ export interface Notification {
   message: string;
   date: string;
   read: boolean;
-  type: 'general' | 'academic' | 'payment';
+  type: 'general' | 'academic' | 'payment' | 'info' | 'important' | 'system';
 }
 
 export interface TimeTableEntry {
@@ -90,4 +115,22 @@ export interface Exam {
   date: string;
   time: string;
   location: string;
+}
+
+// Demo mode interfaces
+export interface DemoStep {
+  id: string;
+  title: string;
+  description: string;
+  target: string; // CSS selector for target element
+  position: 'top' | 'right' | 'bottom' | 'left';
+  order: number;
+}
+
+export interface DemoScenario {
+  id: string;
+  name: string;
+  description: string;
+  role: UserRole;
+  steps: DemoStep[];
 }

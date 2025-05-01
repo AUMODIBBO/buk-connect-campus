@@ -1,10 +1,10 @@
-
 import { useEffect } from "react";
 import { useAuth } from "@/contexts/AuthContext";
 import { useNavigate } from "react-router-dom";
 import LoginForm from "@/components/LoginForm";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
+import { School } from "lucide-react";
 
 const Index = () => {
   const { user } = useAuth();
@@ -27,6 +27,16 @@ const Index = () => {
               className="h-10 w-auto bg-white p-1 rounded"
             />
             <span className="font-medium text-2xl">Bayero University Kano</span>
+          </div>
+          <div className="ml-auto">
+            <Button 
+              onClick={() => navigate('/demo')}
+              className="hidden md:flex bg-white text-buk-blue hover:bg-white/90 items-center gap-2"
+              size="sm"
+            >
+              <School className="h-4 w-4" />
+              <span>School Demo</span>
+            </Button>
           </div>
         </div>
       </header>
@@ -144,6 +154,17 @@ const Index = () => {
             </div>
           </div>
         </section>
+        
+        {/* Demo Button (Mobile) */}
+        <div className="fixed bottom-4 right-4 md:hidden z-30">
+          <Button 
+            onClick={() => navigate('/demo')}
+            className="bg-buk-blue hover:bg-buk-blue/90 flex items-center gap-2 shadow-lg"
+          >
+            <School className="h-4 w-4" />
+            <span>School Demo</span>
+          </Button>
+        </div>
       </main>
       
       <footer className="bg-buk-blue text-white py-12">

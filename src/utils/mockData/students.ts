@@ -10,7 +10,8 @@ export const mockStudents: Student[] = [
     department: "Computer Science",
     level: "200 Level",
     avatar: "",
-    enrollmentDate: "2022-09-15",
+    joinDate: "2022-09-15",
+    role: "student",
     courses: ["CIT101", "MTH201", "BIO150"],
     addressInfo: {
       address: "123 University Road",
@@ -18,7 +19,10 @@ export const mockStudents: Student[] = [
       state: "Kano State",
       zipCode: "700001",
       country: "Nigeria"
-    }
+    },
+    registeredCourses: [],
+    results: [],
+    payments: []
   },
   {
     id: "s2",
@@ -28,7 +32,8 @@ export const mockStudents: Student[] = [
     department: "Engineering",
     level: "300 Level",
     avatar: "",
-    enrollmentDate: "2021-09-10",
+    joinDate: "2021-09-10",
+    role: "student",
     courses: ["ENG301", "PHY202", "MTH201"],
     addressInfo: {
       address: "45 Ibrahim Taiwo Road",
@@ -36,7 +41,10 @@ export const mockStudents: Student[] = [
       state: "Kano State",
       zipCode: "700241",
       country: "Nigeria"
-    }
+    },
+    registeredCourses: [],
+    results: [],
+    payments: []
   },
   {
     id: "s3",
@@ -46,7 +54,8 @@ export const mockStudents: Student[] = [
     department: "Medicine",
     level: "400 Level",
     avatar: "",
-    enrollmentDate: "2020-08-25",
+    joinDate: "2020-08-25",
+    role: "student",
     courses: ["MED401", "BIO305", "CHM302"],
     addressInfo: {
       address: "78 Zoo Road",
@@ -54,6 +63,9 @@ export const mockStudents: Student[] = [
       state: "Kano State",
       zipCode: "700212",
       country: "Nigeria"
-    }
+    },
+    registeredCourses: [],
+    results: [],
+    payments: []
   }
 ];
